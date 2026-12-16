@@ -15,6 +15,7 @@ const SECURITY_HEADERS = [
 
 const nextConfig: NextConfig = {
   experimental: {
+    agentUpgrade: "security",
     // Comprovantes e notas fiscais vão até 10 MiB na API.
     serverActions: { bodySizeLimit: "11mb" },
   },
